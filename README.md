@@ -1,6 +1,6 @@
 # Hi, I'm Aarush Veera Reddy H 👋
 
-**PES University • Full-Stack • Hackathon Builder** | `PES1UG25AM006` | Bangalore, India
+**PES University • Full-Stack • Hackathon Builder** | Bangalore, India
 
 > Building live, projector-ready experiences — from trading floors to training floors. Astro · FastAPI · Firebase · Tailwind
 
@@ -45,4 +45,4 @@
 > “No shortcuts. No excuses.” — Burnflow
 
 ---
-*Last updated: 2026-08-27 • PES1UG25AM006*
+*Last updated: 2026-08-27*
